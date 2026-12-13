@@ -1,6 +1,5 @@
 # About-me
-My developer portfolio
-<h1 align="center">Hey 👋, I'm Aarav</h1>
+# 👋 Hey, I'm Aarav!
 
 <h3 align="center">CSE Student | Aspiring AI/ML Engineer | Lifelong Learner</h3>
 
@@ -10,65 +9,70 @@ My developer portfolio
 
 ---
 
-### 🚀 About Me
+## 🙋‍♂️ About Me
 
-- 🎓 Computer Science Engineering Student at S.V.N.I.T
-- 💻 Building my programming and problem-solving foundations
-- 🌱 Currently exploring Web Development and AI/ML
+- 🎓 Computer Science Engineering Student
+- 🤖 Interested in AI, Machine Learning and intelligent systems
+- 💻 Building programming and problem-solving foundations
+- 🌱 Exploring Software Engineering and AI/ML
 - 🎯 Working towards becoming an AI/ML Engineer
 
 ---
 
-### 🛠️ Technologies & Tools
+## 🛠️ Technologies & Tools
 
-**💻 Programming Languages**
+### 💻 Programming Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,c" />
 </p>
 
-**🌐 Web Development**
+### 🌐 Web Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>
 
-**🤖 AI & Machine Learning**
+### 🤖 AI & Machine Learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,numpy,sklearn" />
+  <img src="https://skillicons.dev/icons?i=python" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
 </p>
 
-**⚙️ Tools & Workflow**
+### ⚙️ Tools & Workflow
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,obsidian" />
+  <img src="https://img.shields.io/badge/WhisperFlow-555555?style=for-the-badge" />
 </p>
 
 ---
 
-### 📚 Currently Learning
+## 📚 Currently Learning
 
 - Data Structures & Algorithms
 - Machine Learning Fundamentals
 - HTML, CSS & JavaScript
+- NumPy and Pandas
 - APIs and Backend Development
 
 ---
 
-### 📊 GitHub Statistics
+## 📂 My Projects
+
+- 🐍 [Python Mini Projects](https://github.com/Aarav-Gabani-17?tab=repositories)
+- 🌐 [Web Development](https://github.com/Aarav-Gabani-17?tab=repositories)
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Aarav-Gabani-17&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aarav-Gabani-17&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
----
-
-### 🐍 Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Aarav-Gabani-17/Aarav-Gabani-17/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </p>
 
 ---
