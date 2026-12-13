@@ -33,20 +33,21 @@
   <img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>
 
+
 ### 🤖 AI & Machine Learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="48" />
 </p>
 
 ### ⚙️ Tools & Workflow
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,obsidian" />
-  <img src="https://img.shields.io/badge/WhisperFlow-555555?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/WhisperFlow-222222?style=for-the-badge" />
 </p>
 
 ---
